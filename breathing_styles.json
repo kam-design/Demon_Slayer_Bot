@@ -1,0 +1,86 @@
+{
+  "Sun": [
+    { "name": "First Form: Dance", "req": 15, "dmg": 25 },
+    { "name": "Second Form: Clear Blue Sky", "req": 30, "dmg": 35 },
+    { "name": "Third Form: Crimson Red Sun", "req": 45, "dmg": 45 },
+    { "name": "Thirteenth Form", "req": 100, "dmg": 75 }
+  ],
+  "Water": [
+    { "name": "First Form: Water Surface Slash", "req": 15, "dmg": 18 },
+    { "name": "Second Form: Water Wheel", "req": 25, "dmg": 22 },
+    { "name": "Third Form: Flowing Dance", "req": 35, "dmg": 26 },
+    { "name": "Tenth Form: Constant Flux", "req": 60, "dmg": 40 },
+    { "name": "Eleventh Form: Dead Calm", "req": 70, "dmg": 45 }
+  ],
+  "Thunder": [
+    { "name": "First Form: Thunderclap and Flash", "req": 15, "dmg": 24 },
+    { "name": "Second Form: Rice Spirit", "req": 30, "dmg": 30 },
+    { "name": "Fourth Form: Distant Thunder", "req": 45, "dmg": 40 },
+    { "name": "Seventh Form: Honoikazuchi no Kami", "req": 80, "dmg": 60 }
+  ],
+  "Flame": [
+    { "name": "First Form: Unknowing Fire", "req": 15, "dmg": 20 },
+    { "name": "Second Form: Rising Scorching Sun", "req": 25, "dmg": 28 },
+    { "name": "Fourth Form: Blooming Flame Undulation", "req": 40, "dmg": 38 },
+    { "name": "Ninth Form: Rengoku", "req": 75, "dmg": 65 }
+  ],
+  "Stone": [
+    { "name": "First Form: Serpentinite Bipolar", "req": 20, "dmg": 22 },
+    { "name": "Second Form: Upper Smash", "req": 35, "dmg": 30 },
+    { "name": "Third Form: Stone Skin", "req": 45, "dmg": 38 },
+    { "name": "Fifth Form: Arcs of Justice", "req": 65, "dmg": 50 }
+  ],
+  "Wind": [
+    { "name": "First Form: Dust Whirlwind Cutter", "req": 15, "dmg": 20 },
+    { "name": "Second Form: Claws-Purifying Wind", "req": 30, "dmg": 28 },
+    { "name": "Third Form: Clean Storm Wind Tree", "req": 45, "dmg": 35 },
+    { "name": "Ninth Form: Idaten Typhoon", "req": 75, "dmg": 58 }
+  ],
+  "Flower": [
+    { "name": "Second Form: Honorable Shadow Plum", "req": 15, "dmg": 16 },
+    { "name": "Fourth Form: Crimson Hanagoromo", "req": 35, "dmg": 28 },
+    { "name": "Fifth Form: Peonies of Futility", "req": 50, "dmg": 38 },
+    { "name": "Final Form: Equinoctial Vermilion Eye", "req": 85, "dmg": 55 }
+  ],
+  "Insect": [
+    { "name": "Butterfly Dance: Caprice", "req": 15, "dmg": 14 },
+    { "name": "Dance of the Bee Sting: True Flutter", "req": 30, "dmg": 22 },
+    { "name": "Dance of the Dragonfly: Compound Eye Hexagon", "req": 45, "dmg": 30 },
+    { "name": "Hexapod Dance: Hundred-Legged Zigzag", "req": 60, "dmg": 40 }
+  ],
+  "Serpent": [
+    { "name": "First Form: Winding Serpent Slash", "req": 15, "dmg": 19 },
+    { "name": "Second Form: Venom Fangs of the Narrow Head", "req": 30, "dmg": 26 },
+    { "name": "Third Form: Coil Choke", "req": 45, "dmg": 35 },
+    { "name": "Fifth Form: Slithering Serpent", "req": 65, "dmg": 48 }
+  ],
+  "Love": [
+    { "name": "First Form: Shivers of First Love", "req": 15, "dmg": 18 },
+    { "name": "Second Form: Love Pangs", "req": 30, "dmg": 26 },
+    { "name": "Third Form: Catlove Shower", "req": 45, "dmg": 34 },
+    { "name": "Sixth Form: Catlegged Winds of Love", "req": 60, "dmg": 44 }
+  ],
+  "Sound": [
+    { "name": "First Form: Roar", "req": 15, "dmg": 22 },
+    { "name": "Fourth Form: Constant Resounding Slashes", "req": 45, "dmg": 40 },
+    { "name": "Fifth Form: String Performance", "req": 60, "dmg": 50 }
+  ],
+  "Beast": [
+    { "name": "First Fang: Pierce", "req": 15, "dmg": 18 },
+    { "name": "Second Fang: Slice", "req": 25, "dmg": 24 },
+    { "name": "Third Fang: Devour", "req": 35, "dmg": 30 },
+    { "name": "Devouring Fangs", "req": 55, "dmg": 42 }
+  ],
+  "Mist": [
+    { "name": "First Form: Low Clouds, Distant Haze", "req": 15, "dmg": 17 },
+    { "name": "Second Form: Eight-Layered Mist", "req": 30, "dmg": 25 },
+    { "name": "Third Form: Scattering Mist Splash", "req": 45, "dmg": 34 },
+    { "name": "Seventh Form: Obscuring Clouds", "req": 75, "dmg": 55 }
+  ],
+  "Moon": [
+    { "name": "First Form: Dark Moon, Evening Palace", "req": 25, "dmg": 30 },
+    { "name": "Second Form: Pearl Flower Moongazing", "req": 45, "dmg": 45 },
+    { "name": "Third Form: Loathsome Moon, Chains", "req": 65, "dmg": 55 },
+    { "name": "Sixteenth Form: Moonbow, Half-Moon", "req": 110, "dmg": 70 }
+  ]
+}

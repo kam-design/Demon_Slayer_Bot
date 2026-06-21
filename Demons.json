@@ -1,0 +1,25 @@
+{
+    "normal": [
+        { "id": "n1", "name": "Spider Demon", "type": "Normal", "dmg": 15, "crit": 0.1, "quote": "I'm going to weave you into my web!" },
+        { "id": "n2", "name": "Swamp Demon", "type": "Normal", "dmg": 20, "crit": 0.15, "quote": "Your flesh is going to be my dinner." },
+        { "id": "n3", "name": "Hand Demon", "type": "Normal", "dmg": 25, "crit": 0.12, "quote": "Another of Urokodaki's brats for me to consume!" },
+        { "id": "n4", "name": "Susamaru", "type": "Normal", "dmg": 22, "crit": 0.18, "quote": "Let's play until your bones break!" },
+        { "id": "n5", "name": "Yahaba", "type": "Normal", "dmg": 21, "crit": 0.14, "quote": "Do not get your dirt on my arrows, brat!" },
+        { "id": "n6", "name": "Shadow Creeper", "type": "Normal", "dmg": 18, "crit": 0.25, "quote": "You can't slash what you can't see in the dark..." },
+        { "id": "n7", "name": "Flesh-Graft Fiend", "type": "Normal", "dmg": 28, "crit": 0.08, "quote": "More limbs... I need more limbs to grow stronger!" }
+    ],
+    "moons": [
+        { "id": "u1", "name": "Akaza", "type": "Upper Moon", "dmg": 60, "crit": 0.4, "quote": "Become a demon. Let me test your strength!" },
+        { "id": "u2", "name": "Daki", "type": "Upper Moon", "dmg": 50, "crit": 0.35, "quote": "Look at you, so weak and fragile." },
+        { "id": "u3", "name": "Douma", "type": "Upper Moon", "dmg": 70, "crit": 0.45, "quote": "What a beautiful soul. Let me save you from this cruel world." },
+        { "id": "u4", "name": "Kokushibo", "type": "Upper Moon", "dmg": 85, "crit": 0.5, "quote": "You have trained well... but your lineage ends here." },
+        { "id": "u5", "name": "Gyutaro", "type": "Upper Moon", "dmg": 58, "crit": 0.42, "quote": "You're envied, aren't you? Let me tear that smug face apart." },
+        { "id": "u6", "name": "Hantengu", "type": "Upper Moon", "dmg": 64, "crit": 0.38, "quote": "Don't hurt me! Why are you trying to bully a weakling?!" },
+        { "id": "u7", "name": "Gyokko", "type": "Upper Moon", "dmg": 55, "crit": 0.36, "quote": "Your agonizing death will be my greatest masterpiece!" },
+        { "id": "u8", "name": "Kaigaku", "type": "Upper Moon", "dmg": 52, "crit": 0.40, "quote": "I only bow down to those who recognize my true worth." },
+        { "id": "u9", "name": "Nakime", "type": "Upper Moon", "dmg": 48, "crit": 0.30, "quote": "The Infinity Castle moves at my command." },
+        { "id": "l1", "name": "Rui", "type": "Lower Moon", "dmg": 35, "crit": 0.25, "quote": "You think your fake bond can cut through my threads?" },
+        { "id": "l2", "name": "Enmu", "type": "Lower Moon", "dmg": 40, "crit": 0.28, "quote": "Fall into a deep, sweet dream and never wake up again." },
+        { "id": "l3", "name": "Kyogai", "type": "Lower Moon", "dmg": 32, "crit": 0.20, "quote": "Be quiet... my drums will ring through this mansion." }
+    ]
+}
